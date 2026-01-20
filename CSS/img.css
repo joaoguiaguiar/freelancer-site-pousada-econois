@@ -1,0 +1,130 @@
+:root {
+    --verde-musgo: #5a6b4d;
+    --verde-claro: #8fa878;
+    --terra: #a67c52;
+    --bege: #e8dcc4;
+    --areia: #f5f0e8;
+    --branco: #ffffff;
+    --preto: #2c2c2c;
+    --overlay: rgba(0, 0, 0, 0.5);
+}
+
+
+.sobre-imagem {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.sobre-imagem img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.quarto-imagem {
+    height: 250px;
+    overflow: hidden;
+}
+
+.quarto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.quarto-cartao:hover .quarto-imagem img {
+    transform: scale(1.1);
+}
+
+
+.galeria {
+    background: var(--areia);
+    padding: 5rem 0;
+}
+
+.galeria-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.galeria-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 300px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.galeria-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    padding: 2rem 1.5rem 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.galeria-overlay p {
+    color: var(--branco);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.1);
+}
+
+.galeria-item:hover .galeria-overlay {
+    transform: translateY(0);
+}
+
+
+.cta-final {
+    background: linear-gradient(rgba(90, 107, 77, 0.9), rgba(90, 107, 77, 0.9)), 
+                url('../img/hero-principal.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    color: var(--branco);
+    padding: 5rem 2rem;
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        background-attachment: scroll;
+    }
+    
+    .cta-final {
+        background-attachment: scroll;
+    }
+    
+    .sobre-imagem img {
+        height: 300px;
+    }
+    
+    .galeria-grade {
+        grid-template-columns: 1fr;
+    }
+    
+    .galeria-item {
+        height: 250px;
+    }
+}
