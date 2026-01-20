@@ -1,0 +1,54 @@
+.localizacao-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.localizacao-info h3 {
+    font-size: 1.8rem;
+    color: var(--verde-musgo);
+    margin-bottom: 1rem;
+}
+
+.endereco {
+    background: var(--areia);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.pontos-proximos {
+    list-style: none;
+}
+
+.pontos-proximos li {
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.pontos-proximos li:before {
+    content: "📍";
+    position: absolute;
+    left: 0;
+}
+
+.map-placeholder {
+    background: var(--areia);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    height: 400px;
+    position: relative;
+}
+
+.map-placeholder iframe {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 0;
+}

@@ -1,0 +1,26 @@
+.cta-final {
+    background: linear-gradient(rgba(90, 107, 77, 0.9), rgba(90, 107, 77, 0.9)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="400"><rect fill="%238fa878" width="1920" height="400"/></svg>');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    color: var(--branco);
+    padding: 5rem 2rem;
+}
+
+.cta-final h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-final p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}

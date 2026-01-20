@@ -1,0 +1,59 @@
+.btn-primary {
+    background: var(--verde-musgo);
+    color: var(--branco);
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 2px solid var(--verde-musgo);
+}
+
+.btn-primary:hover {
+    background: var(--verde-claro);
+    border-color: var(--verde-claro);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(90, 107, 77, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--branco);
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 2px solid var(--branco);
+}
+
+.btn-secondary:hover {
+    background: var(--branco);
+    color: var(--verde-musgo);
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 999;
+    transition: transform 0.3s ease;
+    font-size: 2rem;
+    color: var(--branco);
+    text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}

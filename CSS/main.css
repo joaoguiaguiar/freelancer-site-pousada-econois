@@ -1,0 +1,13 @@
+@import url('./img.css');
+@import url('./styles/base.css');
+@import url('./styles/components.css');
+@import url('./styles/header.css');
+@import url('./styles/hero.css');
+@import url('./styles/sobre.css');
+@import url('./styles/acomodacoes.css');
+@import url('./styles/experiencia.css');
+@import url('./styles/avaliacoes.css');
+@import url('./styles/localizacao.css');
+@import url('./styles/cta.css');
+@import url('./styles/footer.css');
+@import url('./responsive.css');

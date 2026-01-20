@@ -1,0 +1,47 @@
+.sobre-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.sobre-text h3 {
+    font-size: 2rem;
+    color: var(--verde-musgo);
+    margin-bottom: 1.5rem;
+}
+
+.sobre-text p {
+    margin-bottom: 1.5rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+.sobre-text ul {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.sobre-text ul li {
+    padding: 0.5rem 0;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.sobre-text ul li:before {
+    content: "🌿";
+    position: absolute;
+    left: 0;
+}
+
+.sobre-img {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-img img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}

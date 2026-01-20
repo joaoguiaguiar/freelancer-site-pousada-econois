@@ -1,0 +1,76 @@
+.avaliacoes {
+    background: var(--verde-musgo);
+    color: var(--branco);
+}
+
+.avaliacoes .section-title,
+.avaliacoes .section-subtitle {
+    color: var(--branco);
+}
+
+.rating-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.rating-score {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.rating-text {
+    font-size: 1.2rem;
+}
+
+.depoimentos-slider {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 3rem;
+}
+
+.depoimento {
+    display: none;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+.depoimento.active {
+    display: block;
+}
+
+.depoimento-texto {
+    font-size: 1.3rem;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.depoimento-autor {
+    font-weight: 600;
+}
+
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.slider-btn {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid var(--branco);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+    color: var(--branco);
+}
+
+.slider-btn:hover {
+    background: var(--branco);
+    color: var(--verde-musgo);
+}

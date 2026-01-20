@@ -1,0 +1,29 @@
+.experiencia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.experiencia-item {
+    text-align: center;
+    padding: 2rem;
+    background: var(--areia);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.experiencia-item:hover {
+    transform: translateY(-5px);
+}
+
+.experiencia-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.experiencia-item h3 {
+    font-size: 1.2rem;
+    color: var(--verde-musgo);
+    margin-bottom: 0.5rem;
+}
