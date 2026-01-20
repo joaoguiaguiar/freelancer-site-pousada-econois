@@ -1,11 +1,8 @@
 # 🏡 Pousada Econois — Site Institucional (Portfólio)
 
-Projeto de site institucional desenvolvido como **case de portfólio** para o segmento de **pousadas e hospedagens**, com foco em **experiência do usuário, conversão e identidade visual alinhada à natureza**.
+Repositório do **site oficial da Pousada Econois**, hospedado e mantido para uso em produção.
 
-O site foi inspirado na **Pousada Econois**, localizada em Alto Paraíso de Goiás (Chapada dos Veadeiros), e tem como objetivo servir como **vitrine profissional** para atrair novas pousadas interessadas em:
-- Criação de sites
-- Marketing digital
-- Presença online profissional
+Este projeto contém todo o código-fonte responsável pela apresentação institucional da pousada, informações de acomodações, comodidades, localização e canais de contato para reservas.
 
 ---
 
@@ -75,12 +72,6 @@ O site foi desenvolvido para funcionar perfeitamente em:
 
 Site desenvolvido por **João Guilherme**,  
 Desenvolvedor Full Stack & DevOps.
-
-Tecnologias e áreas de atuação:
-- HTML | CSS | JavaScript
-- WordPress | PHP | MySQL
-- Docker | Kubernetes
-- Infraestrutura e DevOps
 
 ---
 
