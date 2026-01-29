@@ -1,4 +1,4 @@
-# 🏡 Pousada Econois — Site Institucional (Portfólio)
+# 🏡 Pousada Econois — Site Institucional 
 
 Repositório do **site oficial da Pousada Econois**, hospedado e mantido para uso em produção.
 
