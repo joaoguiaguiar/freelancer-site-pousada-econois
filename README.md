@@ -70,10 +70,4 @@ O site foi desenvolvido para funcionar perfeitamente em:
 
 ## 👨‍💻 Desenvolvimento
 
-Site desenvolvido por **João Guilherme**,  
-Desenvolvedor Full Stack & DevOps.
-
----
-
-© Pousada Econois — Todos os direitos reservados
-
+https://freelancer-site-pousada-econois.vercel.app/
